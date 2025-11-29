@@ -45,7 +45,7 @@ centerLane: false
 |:---|:---:|:---:|
 |`bpm`|A positive number up to 350, preferably whole|The speed of the song, in Beats Per Minute.|
 |`precision`|A natural number up to 10|How many 'points' in the song between each beat.|
-|`6lanes`|a 'boolean', meaning that the value must either be "true" or "false"|Whether there are 6 lanes or 4|
+|`sixLanes`|a 'boolean', meaning that the value must either be "true" or "false"|Whether there are 6 lanes or 4|
 |`centerLane`|also a boolean|Whether there's a 7th/5th lane in the center|
 
 >[!NOTE]
@@ -66,13 +66,13 @@ For example, the following code will result in a song with a single note on the 
 <
 bpm: 60
 precision: 3
-6lanes: false
+sixLanes: false
 centerLane: true
 >
 
 [
 .....
-.F...
+.0...
 ]
 ```
 
