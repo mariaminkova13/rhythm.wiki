@@ -3,6 +3,7 @@ Code, ideas, Russian translation, and art made by me! Visual Studio Code & Ibis 
 # Asset Sources
 [Vignette Shader](https://www.shadertoy.com/view/lsKSWR)
 [JPEG-style Pixelation Shader](https://www.shadertoy.com/view/llfyz4)
+[custom cursor base code](https://www.cssscript.com/osu-lazer-style-cursor/)
 
 |                         Font |                                Name with Link                                 |
 | ---------------------------: | :---------------------------------------------------------------------------: |
