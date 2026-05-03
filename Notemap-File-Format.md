@@ -22,7 +22,7 @@ centerLane: false
 >[!NOTE]
 >Other information, such as the song name, author, & difficulty, is stored in [albums.yaml]().
 
-The body maps the actual song. Every 'point' in the song (beginning to end, top to bottom) is a single line with characters for every included lane, in the order lanes appear within the game (SDFcenterJKL).
+The body maps the actual song. Every 'point' in the song (beginning to end, top to bottom) is a single line with characters for every included lane, in the order lanes appear within the game (SDFcenterJKL). Lanes are separated by spaces.
 - A dot `.` represents an empty space
 - A note, like `C4` or `F#3` or `Db5` represents a note sung by your character
 - An `X` represents a note not sung by the character
@@ -35,9 +35,9 @@ sixLanes: false
 centerLane: true
 
 ----------------
-.C4..X
-.D4..X
-.E4..X
-.F4..X
-.G4..X
+. C4 . . X
+. D4 . . X
+. E4 . . X
+. F4 . . X
+. G4 . . X
 ```
