@@ -1,26 +1,15 @@
-This game utilizes its own file format for charting notes to each song, with the `.nm` file extension.
+This game uses its own file format for charting notes to each song, with the `.nm` file extension.
 
-Every file has a head and body, which are seperated by 3+ dashes. The head lists parameters necessary for reading the file. Semicolons and line breaks are used.
+Every file has a header and a body, separated by 3+ dashes. The header lists the parameters necessary to read the file. Semicolons and line breaks are used. Here is a table of all parameters listed in the head:
 
-For example:
-```
-bpm: 120
-beatsPerBar: 4
-sixLanes: false
-centerLane: false
+|Name|Value|Description|Default|
+|:---|:---:|:---:|:---:|
+|`bpm`|Number 30-350|The speed of the song in beats per minute.|90|
+|`sixLanes`|boolean|Whether there are 6 lanes or 4|true|
+|`centerLane`|boolean|Whether there's a 7th/5th lane in the center|false|
+|`beatsPerBar`|integer|The number of beats in every bar;<br> the numerator of the song's time signature<br>The game kinda flashes with every beat of the music <br>and this is used to flash more strongly at the start of each bar|4|
 
---------------------
-
-[body]
-```
-|Name|Value|Description|
-|:---|:---:|:---:|
-|`bpm`|Number 0-350|The speed of the song in beats per minute.|
-|`sixLanes`|boolean|Whether there are 6 lanes or 4|
-|`centerLane`|boolean|Whether there's a 7th/5th lane in the center|
-
->[!NOTE]
->Other information, such as the song name, author, & difficulty, is stored in [albums.yaml]().
+Other information, such as the song name, author, & difficulty, is stored in [albums.yaml]().
 
 The body maps the actual song. Every 'point' in the song (beginning to end, top to bottom) is a single line with characters for every included lane, in the order lanes appear within the game (SDF[center]JKL). Lanes are separated by spaces.
 - A dot `.` represents an empty space
