@@ -22,12 +22,13 @@ centerLane: false
 >[!NOTE]
 >Other information, such as the song name, author, & difficulty, is stored in [albums.yaml]().
 
-The body maps the actual song. Every 'point' in the song (beginning to end, top to bottom) is a single line with characters for every included lane, in the order lanes appear within the game (SDFcenterJKL). Lanes are separated by spaces.
+The body maps the actual song. Every 'point' in the song (beginning to end, top to bottom) is a single line with characters for every included lane, in the order lanes appear within the game (SDF[center]JKL). Lanes are separated by spaces.
 - A dot `.` represents an empty space
 - A note, like `C4` or `F#3` or `Db5` represents a note sung by your character
 - An `X` represents a note not sung by the character
+- An `H` is for throughout the duration of hold notes. The start of a hold note must have brackets that denote the pitch: `H(C4)`. Silent hold notes should have an X `H(X)` or an empty space `H()`.
 
-For example, the following code will result in a song with an ascending scale on the F lane, a repeating silent note on the L lane. Afterward, the player will wait until the audio file of the song is done playing:
+For example, the following code will result in a song with an ascending scale on the F lane, a repeating silent note on the L lane, and then a C4 hold note on the spacebar lane. Afterward, the player will wait until the audio file of the song is done playing.
 ```
 bpm: 60
 precision: 3
@@ -40,4 +41,8 @@ centerLane: true
 . E4 . . X
 . F4 . . X
 . G4 . . X
+. . H(C4) . .
+. . H . .
+. . H . .
+. . H . .
 ```
