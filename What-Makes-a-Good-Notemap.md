@@ -9,6 +9,6 @@
 * Not too repetitive
    - Use both hold notes and tap notes
    - If the song is very repetitive, alter the notemap enough for it to feel fresh each time
-   - Use a variety of patterns (examples from osu below)
-
-<img height="512" src="https://github.com/user-attachments/assets/120b3395-e297-4949-a23d-2b90a14d9cf2" />
+   - Use a variety of patterns
+        - [examples from OsuMania](https://osu.ppy.sh/wiki/en/Beatmap/Pattern/osu%21mania)
+        - [examples from Flash Flash Revolution](https://ffr.fandom.com/wiki/Category:Patterns)
