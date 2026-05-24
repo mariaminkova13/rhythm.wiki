@@ -18,18 +18,19 @@ The body maps the actual song. Every 'point' in the song (beginning to end, top 
 - An `X` represents a note not sung by the character
 - An `H` is for throughout the duration of hold notes. The start of a hold note must have brackets that denote the pitch: `H(C4)`. Silent hold notes should have an X `H(X)` or an empty space `H()`.
 
-For example, the following code will result in a song with an ascending scale on the F lane, a repeating silent note on the L lane, and then a C4 hold note on the spacebar lane. Afterward, the player will wait until the audio file of the song is done playing.
+> After the notemap is over, the player will wait until the audio file of the song is done playing.
+
+For example:
 ```
 bpm: 60
-precision: 3
+beatsPerBar: 3
 sixLanes: false
 centerLane: true
-
 ----------------
 . C4 . . X
-. D4 . . X
+. D4 . X .
 . E4 . . X
-. F4 . . X
+. F4 . X .
 . G4 . . X
 . . H(C4) . .
 . . H . .
@@ -59,3 +60,19 @@ Example:
 0:10.256 > 0:11.500
 "Never gonna let you down"
 ```
+TODO: specify parts with custom names such as [chorus], [verse], [verse2] [A], [B'], and then include these in main markup
+
+# Core Principles
+- Be as simple and human-readable as possible
+- Use line breaks and whitespace for separation rather than brackets or semicolons
+- Be tailored to fit use in this game in particular
+- Set defaults
+TODO: make a simple editor that combines both of these and shows comments as speech-bubbles and shows TODOS and FIXMES in sidebar
+
+> [!TIP]
+> Both of these markup language things have the same comment syntax; prefixing a hashtag `#` to every line.
+>
+> Example:
+> ```
+> # This is a comment
+> ```
