@@ -1,4 +1,5 @@
-This game uses its own file format for charting notes to each song, with the `.nm` file extension.
+# For Notemaps (`.nm`)
+This game uses its own file format for charting notes to each song.
 
 Every file has a header and a body, separated by 3+ dashes. The header lists the parameters necessary to read the file. Semicolons and line breaks are used. Here is a table of all parameters listed in the head:
 
@@ -34,4 +35,27 @@ centerLane: true
 . . H . .
 . . H . .
 . . H . .
+```
+
+# For Subtitles (`.sst`)
+For adding subtitles to songs with lyrics, the game uses another custom file format. The subtitle file path should be included in its yaml the song's yaml.
+
+>`.sst` stands for for Simple SubTitles.
+
+- Every line is separated by empty lines.
+- They consist of the start and end times in `minutes:seconds.milliseconds`, with an arrow `>` in between.
+- The text must be right underneath its times and must have quotation marks. 
+- These must also be in order, and times may not overlap
+- Notating milliseconds is optional; no millisecond indication will be read as `.000`.
+
+Example:
+```
+0:0 > 0:10
+"Never gonna give you up"
+
+3:1 > 3:2
+"something something something"
+
+0:10.256 > 0:11.500
+"Never gonna let you down"
 ```
