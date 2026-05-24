@@ -7,7 +7,7 @@ Every file has a header and a body, separated by 3+ dashes. The header lists the
 |`bpm`|Number 30-350|The speed of the song in beats per minute.|90|
 |`sixLanes`|boolean|Whether there are 6 lanes or 4|true|
 |`centerLane`|boolean|Whether there's a 7th/5th lane in the center|false|
-|`beatsPerBar`|integer|The number of beats in every bar;<br> the numerator of the song's time signature<br>The game kinda flashes with every beat of the music <br>and this is used to flash more strongly at the start of each bar|4|
+|`beatsPerBar`|natural number|The number of beats in every bar;<br> the numerator of the song's time signature<br>The game kinda flashes with every beat of the music <br>and this is used to flash more strongly at the start of each bar|4|
 
 Other information, such as the song name, author, & difficulty, is stored in [albums.yaml]().
 
