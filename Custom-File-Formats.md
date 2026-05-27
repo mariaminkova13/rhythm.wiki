@@ -44,30 +44,23 @@ For adding subtitles to songs with lyrics, the game uses another custom file for
 >`.sst` stands for for Simple SubTitles.
 
 - Every line is separated by empty lines.
-- They consist of the start and end times in `minutes:seconds.milliseconds`, with an arrow `>` in between.
+- They consist of the start and end times in `minutes:seconds.milliseconds`, with a dash `-` in between.
 - The text must be right underneath its times and must have quotation marks. 
 - These must also be in order, and times may not overlap
 - Notating milliseconds is optional; no millisecond indication will be read as `.000`.
 
 Example:
 ```
-0:0 > 0:10
+0:0 - 0:10
 "Never gonna give you up"
 
-3:1 > 3:2
+3:1 - 3:2
 "something something something"
 
-0:10.256 > 0:11.500
+0:10.256 - 0:11.500
 "Never gonna let you down"
 ```
 TODO: specify parts with custom names such as [chorus], [verse], [verse2] [A], [B'], and then include these in main markup
-
-# Core Principles
-- Be as simple and human-readable as possible
-- Use line breaks and whitespace for separation rather than brackets or semicolons
-- Be tailored to fit use in this game in particular
-- Set defaults
-TODO: make a simple editor that combines both of these and shows comments as speech-bubbles and shows TODOS and FIXMES in sidebar
 
 > [!TIP]
 > Both of these markup language things have the same comment syntax; prefixing a hashtag `#` to every line.
